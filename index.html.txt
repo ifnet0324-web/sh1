@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>超悅地政士事務所 - 梁立縈</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #F2B705;      /* Logo 房屋框 */
+            --green: #8CC63F;     /* Logo 門框 */
+            --brown: #B38E5D;     /* Logo 弧線 */
+            --line-green: #06C755; /* LINE 品牌綠 */
+            --bg-light: #FFFCF7;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            margin: 0; padding: 0;
+            background-color: var(--bg-light);
+            color: #333;
+        }
+
+        /* 導航欄 */
+        header {
+            background: #fff;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--gold);
+            position: sticky;
+            top: 0; z-index: 1000;
+        }
+
+        .logo-text h1 { margin: 0; font-size: 1.3rem; color: var(--brown); }
+        .logo-text p { margin: 0; font-size: 0.65rem; letter-spacing: 1px; color: #999; }
+
+        /* 個人主視覺區 */
+        .hero {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+            background: white;
+            text-align: center;
+        }
+
+        .profile-container { position: relative; }
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid var(--gold);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .name-area { margin-top: 25px; }
+        .badge { background: var(--gold); color: white; padding: 3px 15px; border-radius: 20px; font-size: 0.85rem; }
+        .name-title { font-size: 2.2rem; color: var(--brown); margin: 10px 0; font-weight: 700; }
+        .sub-info { color: #888; font-size: 0.95rem; margin-bottom: 20px; }
+
+        /* 聯絡資訊卡片 */
+        .contact-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 25px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            border-top: 10px solid var(--green);
+        }
+        .card.daxi { border-top-color: var(--gold); }
+
+        .card h3 { margin: 0 0 15px 0; color: #444; font-size: 1.4rem; display: flex; align-items: center; }
+        .card p { margin: 8px 0; font-size: 0.95rem; line-height: 1.6; }
+
+        /* 手機按鈕優化 */
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.2s;
+        }
+        .btn-call { background: var(--green); color: white; }
+        .btn-line { background: var(--line-green); color: white; margin-top: 30px; font-size: 1.1rem; }
+        .btn-map { background: #eee; color: #555; font-size: 0.9rem; }
+        .btn:active { transform: scale(0.96); opacity: 0.9; }
+
+        /* 文章編輯預留區 */
+        .blog-section {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            border: 2px dashed #ddd;
+        }
+
+        footer {
+            background: #333;
+            color: #bbb;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.85rem;
+        }
+
+        @media (min-width: 768px) {
+            .hero { flex-direction: row; justify-content: center; text-align: left; padding: 80px 20px; }
+            .profile-container { margin-right: 60px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-text">
+        <h1>超悅地政士事務所</h1>
+        <p>LAND REGISTRATION OFFICE</p>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="profile-container">
+        <img src="形象照.jpg" alt="梁立縈 地政士" class="profile-img">
+    </div>
+    <div class="name-area">
+        <span class="badge">地政士國家考試及格</span>
+        <h2 class="name-title">梁立縈</h2>
+        <div class="sub-info">
+            (104)台內地登字第027548號<br>
+            專業誠信 · 暖心服務
+        </div>
+        <a href="https://lin.ee/DLO4oz4" target="_blank" class="btn btn-line">
+            💬 加入 LINE 線上諮詢
+        </a>
+    </div>
+</section>
+
+<div class="contact-wrap">
+    <div class="card">
+        <h3>📍 三峽總所</h3>
+        <p><strong>地址：</strong>新北市三峽區國光街364巷15號</p>
+        <p><strong>電話：</strong>02-86766056</p>
+        <p><strong>傳真：</strong>02-86766036</p>
+        <a href="tel:0286766056" class="btn btn-call">📞 直接撥打電話</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=新北市三峽區國光街364巷15號" target="_blank" class="btn btn-map">🧭 開啟地圖導航</a>
+    </div>
+
+    <div class="card daxi">
+        <h3>📍 大溪通訊地</h3>
+        <p><strong>地址：</strong>桃園市大溪區埔頂路二段352號</p>
+        <p><strong>電話：</strong>03-3802977</p>
+        <p><strong>傳真：</strong>03-3802922</p>
+        <a href="tel:033802977" class="btn btn-call" style="background:var(--gold)">📞 直接撥打電話</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=桃園市大溪區埔頂路二段352號" target="_blank" class="btn btn-map">🧭 開啟地圖導航</a>
+    </div>
+</div>
+
+<section class="blog-section">
+    <h3 style="color:var(--brown)">📝 最新地政專欄</h3>
+    <p style="color:#888; font-size: 0.9rem;">您可以在此發佈專業知識，建立權威形象。</p>
+    <hr style="border:0; border-top:1px solid #eee; margin:20px 0;">
+    <div contenteditable="true" style="min-height: 100px; color: #555;">
+        <strong>點擊此處開始撰寫您的第一篇專業文章...</strong>
+    </div>
+</section>
+
+<footer>
+    <p>超悅地政士事務所 | 梁立縈地政士</p>
+    <p>Email: ifnet0324@gmail.com</p>
+    <p style="margin-top:20px; opacity:0.6;">© 2026 Chaoyue Land Registration. <br>專業辦理繼承、贈與、稅務規劃、土地登記</p>
+</footer>
+
+</body>
+</html>
